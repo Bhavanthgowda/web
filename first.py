@@ -1,2 +1,1 @@
 print("python")
-print("Po")
